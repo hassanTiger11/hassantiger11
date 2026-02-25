@@ -12,7 +12,7 @@
 
 ###
 
-# 👋 Hi, I'm Hassan Alnamer
+# 👋 Hi, I'm Hassan
 
 **Strategist | AI & ML Engineer | Builder**
 
